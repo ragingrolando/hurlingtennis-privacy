@@ -10,26 +10,57 @@
     h2 { font-size: 1.1em; margin-top: 1.5em; }
     p { margin: 0.6em 0; }
     .updated { color: #666; font-size: 0.9em; }
+    ul { margin: 0.6em 0; padding-left: 1.3em; }
+    li { margin: 0.3em 0; }
   </style>
 </head>
 <body>
   <h1>HurlingTennis Booker Enhancer - Privacy Policy</h1>
-  <p class="updated">Last updated: 17 April 2026</p>
+  <p class="updated">Last updated: 30 November 2026 (version 1.26.1)</p>
 
   <h2>What this extension does</h2>
-  <p>HurlingTennis Booker Enhancer is a browser extension that modifies the visual presentation of The Hurlingham Club's court booking page (hosted on legendonlineservices.co.uk). It adds filtering controls, colour-coding, and keyboard shortcuts to make booking courts faster.</p>
+  <p>HurlingTennis Booker Enhancer is a browser extension that changes how The Hurlingham Club's booking site (hosted on legendonlineservices.co.uk) looks and behaves. It adds filters, colour-coding and keyboard shortcuts to the court timetable, simplifies the login, home, My Bookings and basket pages, and does some routine clicks for you. You still book and pay through the club's own system.</p>
 
   <h2>Data collection</h2>
-  <p>This extension does not collect, transmit, or share any personal data. It does not communicate with any external servers. It has no analytics, no tracking, and no telemetry.</p>
+  <p>This extension does not collect, transmit or share any personal data. It does not communicate with any server other than the club's booking site you are already using. It has no analytics, no tracking and no telemetry.</p>
 
-  <h2>Local storage</h2>
-  <p>The extension saves your filter preferences (court type, time period, and hide-full toggle) to your browser's localStorage on the legendonlineservices.co.uk domain. This data never leaves your browser and is only used to remember your filter settings between visits.</p>
+  <h2>What is stored in your browser</h2>
+  <p>The extension saves a few things in your browser's localStorage for the legendonlineservices.co.uk site. None of it ever leaves your browser.</p>
+  <ul>
+    <li><strong>Your filter settings</strong> (surfaces, time of day, duration and the hide-full option), so the timetable looks the same next visit.</li>
+    <li><strong>A short list of your upcoming bookings</strong> (court name, date and times), so the home page can show your next booking straight away. It is refreshed whenever you view My Bookings, and bookings drop off the list once they have ended. Family members' bookings are never stored.</li>
+    <li><strong>Your pinned sports</strong> (the names of the categories you starred), so they stay at the top of the list.</li>
+    <li><strong>Whether auto-continue is on or off</strong> in the basket.</li>
+    <li><strong>Your full-page filters</strong> for each sport and for classes.</li>
+    <li><strong>Your chosen experience</strong> (Enhanced or Full page), and, for a moment, the sport you tapped on the home screen so the booking page can open it.</li>
+  </ul>
+  <p>If you choose activities by hand instead of letting the extension tick them, that choice is kept in sessionStorage until you close the browser.</p>
+  <p>To remove this data, uninstall the extension or clear the site data for legendonlineservices.co.uk in Chrome's settings.</p>
+
+  <h2>Pages loaded in the background</h2>
+  <p>When you open the club site's home page, the extension loads your My Bookings page invisibly in the background to refresh the "next booking" line. This is the same page, on the same site, that you would see by clicking My Bookings yourself, using your existing sign-in. Nothing is sent anywhere else, and the hidden page is removed as soon as it has been read.</p>
+
+  <h2>Actions taken on your behalf</h2>
+  <p>To save clicks, the extension presses some of the booking site's own buttons for you:</p>
+  <ul>
+    <li>When you choose a sport, it ticks all of that sport's activities and opens the timetable.</li>
+    <li>On the timetable, the day buttons and calendar use the site's own date controls.</li>
+    <li>In the basket, it ticks the "I accept the terms &amp; conditions" box once (you can untick it) and hides the View Terms &amp; Conditions button. By booking with the extension installed you are accepting the club's terms, as you would by ticking the box yourself.</li>
+    <li>Once that box is ticked, it presses the basket's Continue button for you after a 3-second countdown. You can press Stop during the countdown, or untick "Auto-continue" to switch this off.</li>
+  </ul>
+  <p>It never enters payment details for you.</p>
+
+  <h2>Full page mode (optional)</h2>
+  <p>Full page mode is off unless you switch it on. When it is on, the extension asks the club's booking site, using your existing sign-in, for the same information its own pages show: sports, classes, available times, your basket and your bookings. These requests go only to legendonlineservices.co.uk. It adds a slot to your basket only when you press "Add to basket", and cancels a booking only when you press "Cancel booking" and confirm. Payment always happens on the club's own checkout page.</p>
 
   <h2>Permissions</h2>
-  <p>The extension requires no special Chrome permissions. It runs as a content script on legendonlineservices.co.uk pages only. It cannot access your browsing history, bookmarks, downloads, or any other browser data.</p>
+  <p>The extension requires no special Chrome permissions. It runs as a content script on legendonlineservices.co.uk pages only. It cannot access your browsing history, bookmarks, downloads or any other browser data.</p>
 
   <h2>Third parties</h2>
-  <p>This extension does not share data with any third parties. It loads no external scripts, fonts, or resources.</p>
+  <p>This extension does not share data with any third parties. It loads no external scripts, fonts or resources.</p>
+
+  <h2>Independence</h2>
+  <p>This is an independent project by a club member, endorsed by The Hurlingham Club. It is not made, endorsed or supported by Legend / Xplor Technologies, who make the booking system.</p>
 
   <h2>Changes</h2>
   <p>If this privacy policy changes, the updated version will be published here with a new date.</p>
